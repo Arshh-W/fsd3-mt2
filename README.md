@@ -1,5 +1,5 @@
 Live URL: https://campuseventsmt2.netlify.app/
-backend: https://capmusevents.onrender.com/
+backend: https://capmusevents.onrender.com/api/health
 
 
 
