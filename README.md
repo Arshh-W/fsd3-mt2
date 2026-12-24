@@ -1,3 +1,8 @@
+Live URL: https://campuseventsmt2.netlify.app/
+backend: https://capmusevents.onrender.com/
+
+
+
 # Campus Event Registration System
 
 A simple full-stack app to manage campus events and register students. Built for the Full Stack Development MT2 practical using React, Vite, Express, MongoDB, and Mongoose.
